@@ -1,0 +1,288 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1452" width="1600" height="1452" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13">
+<title>Data loading for a new tenant — the process, one record per role</title>
+<desc>Four lanes over six phases. The old DMS is outside. The data team member decides the data load, the tenant decides the data instructions, the consultant decides the training. Arrows between the lanes carry the reason for each hand-over. Three views are built from the records: the go-live date, the keep list and the re-entry list. Twelve scenarios follow, four of them answered.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#374151" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="arrow-grey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#9ca3af" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1600" height="1452" fill="#ffffff"/>
+<text x="800" y="34" text-anchor="middle" font-size="18" font-weight="600" fill="#1c1e21">Data loading for a new tenant — the process, one record per role</text>
+<text x="800" y="56" text-anchor="middle" font-size="13" fill="#6b7280">three roles, three records: the data load, the data instructions and the training · one thing outside: the old DMS · three views · 12 scenarios, 4 of them answered</text>
+<text x="800" y="76" text-anchor="middle" font-size="12" fill="#6b7280">yellow: the roles · pale: their records · white: what each one does · dark arrows: a hand-over and its reason · green: views, built from the records · pink: outside · purple: a real rule</text>
+<rect x="12" y="140" width="1576" height="96" rx="10" fill="#f9fafb" stroke="#e5e7eb"/>
+<rect x="12" y="248" width="1576" height="238" rx="10" fill="#f9fafb" stroke="#e5e7eb"/>
+<rect x="12" y="498" width="1576" height="238" rx="10" fill="#f9fafb" stroke="#e5e7eb"/>
+<rect x="12" y="748" width="1576" height="238" rx="10" fill="#f9fafb" stroke="#e5e7eb"/>
+<text x="160" y="119" text-anchor="middle" font-size="12" font-style="italic" fill="#6b7280">who decides · the record they keep</text>
+<rect id="b1" x="318" y="100" width="200" height="28" rx="14" fill="#f3f4f6" stroke="#d1d5db"/>
+<text x="418" y="119" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1e21">1 · Kick-off</text>
+<rect id="b2" x="530" y="100" width="200" height="28" rx="14" fill="#f3f4f6" stroke="#d1d5db"/>
+<text x="630" y="119" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1e21">2 · Access and extract</text>
+<rect id="b3" x="742" y="100" width="200" height="28" rx="14" fill="#f3f4f6" stroke="#d1d5db"/>
+<text x="842" y="119" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1e21">3 · Load round, at least twice</text>
+<rect id="b4" x="954" y="100" width="200" height="28" rx="14" fill="#f3f4f6" stroke="#d1d5db"/>
+<text x="1054" y="119" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1e21">4 · Check-in and training</text>
+<rect id="b5" x="1166" y="100" width="200" height="28" rx="14" fill="#f3f4f6" stroke="#d1d5db"/>
+<text x="1266" y="119" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1e21">5 · Final Friday</text>
+<rect id="b6" x="1378" y="100" width="200" height="28" rx="14" fill="#f3f4f6" stroke="#d1d5db"/>
+<text x="1478" y="119" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1e21">6 · Monday: go-live</text>
+<rect id="b7" x="20" y="148" width="280" height="80" rx="10" fill="#fbcfe8" stroke="#db2777" stroke-width="1.4"/>
+<text x="160" y="169" text-anchor="middle" font-size="14" font-weight="600" fill="#1c1e21">The old DMS · a competitor's</text>
+<text x="160" y="187" text-anchor="middle" font-size="11" fill="#44403c">outside: no record, we own none of it</text>
+<text x="160" y="202" text-anchor="middle" font-size="11" fill="#44403c">we note what it gave us, how and when</text>
+<text x="160" y="217" text-anchor="middle" font-size="11" fill="#44403c">access · report shapes · support's pace</text>
+<rect id="b8" x="20" y="256" width="280" height="50" rx="10" fill="#fef08a" stroke="#ca8a04" stroke-width="1.4"/>
+<text x="160" y="277" text-anchor="middle" font-size="15" font-weight="600" fill="#1c1e21">Data team member</text>
+<text x="160" y="294" text-anchor="middle" font-size="11" fill="#44403c">goal: the tenant's data in, and right, by go-live</text>
+<rect id="b9" x="20" y="312" width="280" height="166" rx="10" fill="#fef9c3" stroke="#a16207" stroke-width="2.2"/>
+<text x="160" y="329" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="1.2" fill="#92400e">ONE PER TENANT COMING ABOARD</text>
+<text x="160" y="350" text-anchor="middle" font-size="16" font-weight="700" fill="#1c1e21">Data load</text>
+<text x="160" y="366" text-anchor="middle" font-size="11" font-style="italic" fill="#0f766e">decided by the data team member</text>
+<text x="36" y="386" font-size="11.5" fill="#1c1e21">source: reports, database copy, or extract</text>
+<text x="36" y="401" font-size="11.5" fill="#1c1e21">rounds: initial · reloads · final</text>
+<text x="36" y="416" font-size="11.5" fill="#1c1e21">edge cases raised · scripts adjusted</text>
+<text x="36" y="431" font-size="11.5" fill="#1c1e21">go-live date: my yes, or my doubt</text>
+<text x="36" y="449" font-size="11" font-weight="700" font-style="italic" fill="#7e22ce">rule: a round wipes all but the keep list</text>
+<text x="36" y="465" font-size="11" font-weight="700" font-style="italic" fill="#7e22ce">rule: no round after go-live</text>
+<rect id="b10" x="20" y="506" width="280" height="50" rx="10" fill="#fef08a" stroke="#ca8a04" stroke-width="1.4"/>
+<text x="160" y="527" text-anchor="middle" font-size="15" font-weight="600" fill="#1c1e21">Tenant</text>
+<text x="160" y="544" text-anchor="middle" font-size="11" fill="#44403c">goal: open on Monday with their own data</text>
+<rect id="b11" x="20" y="562" width="280" height="166" rx="10" fill="#fef9c3" stroke="#a16207" stroke-width="2.2"/>
+<text x="160" y="579" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="1.2" fill="#92400e">ONE PER TENANT COMING ABOARD</text>
+<text x="160" y="600" text-anchor="middle" font-size="16" font-weight="700" fill="#1c1e21">Data instructions</text>
+<text x="160" y="616" text-anchor="middle" font-size="11" font-style="italic" fill="#0f766e">decided by the tenant</text>
+<text x="36" y="636" font-size="11.5" fill="#1c1e21">scope accepted: what is re-entered by hand</text>
+<text x="36" y="651" font-size="11.5" fill="#1c1e21">access to the old DMS: granted</text>
+<text x="36" y="666" font-size="11.5" fill="#1c1e21">answers to the edge cases</text>
+<text x="36" y="681" font-size="11.5" fill="#1c1e21">keep requests: 'customers as they are now'</text>
+<text x="36" y="696" font-size="11.5" fill="#1c1e21">go-live date: my yes, or my doubt</text>
+<text x="36" y="714" font-size="11" font-weight="700" font-style="italic" fill="#7e22ce">rule: an answer stands for later rounds</text>
+<rect id="b12" x="20" y="756" width="280" height="50" rx="10" fill="#fef08a" stroke="#ca8a04" stroke-width="1.4"/>
+<text x="160" y="777" text-anchor="middle" font-size="15" font-weight="600" fill="#1c1e21">Consultant</text>
+<text x="160" y="794" text-anchor="middle" font-size="11" fill="#44403c">goal: a tenant who can work on day one</text>
+<rect id="b13" x="20" y="812" width="280" height="166" rx="10" fill="#fef9c3" stroke="#a16207" stroke-width="2.2"/>
+<text x="160" y="829" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="1.2" fill="#92400e">ONE PER TENANT COMING ABOARD</text>
+<text x="160" y="850" text-anchor="middle" font-size="16" font-weight="700" fill="#1c1e21">Training</text>
+<text x="160" y="866" text-anchor="middle" font-size="11" font-style="italic" fill="#0f766e">decided by the consultant</text>
+<text x="36" y="886" font-size="11.5" fill="#1c1e21">sessions on the tenant's own data</text>
+<text x="36" y="901" font-size="11.5" fill="#1c1e21">problems noticed in the data</text>
+<text x="36" y="916" font-size="11.5" fill="#1c1e21">keep requests from the sessions</text>
+<text x="36" y="931" font-size="11.5" fill="#1c1e21">final data checked with the tenant</text>
+<text x="36" y="946" font-size="11.5" fill="#1c1e21">go-live date: my yes, or my doubt</text>
+<text x="36" y="964" font-size="11" font-style="italic" fill="#0f766e">suggestion: start after the initial load</text>
+<rect id="b14" x="326" y="336" width="184" height="62" rx="7" fill="#ffffff" stroke="#374151" stroke-width="1.2"/>
+<text x="418" y="361" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Holds the kick-off call</text>
+<text x="418" y="380" text-anchor="middle" font-size="11" fill="#44403c">explains the data process</text>
+<rect id="b15" x="326" y="586" width="184" height="62" rx="7" fill="#ffffff" stroke="#374151" stroke-width="1.2"/>
+<text x="418" y="605" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Accepts the scope</text>
+<text x="418" y="622" text-anchor="middle" font-size="11" fill="#44403c">open sales orders, work</text>
+<text x="418" y="637" text-anchor="middle" font-size="11" fill="#44403c">orders, rentals: by hand</text>
+<rect id="b16" x="538" y="157" width="184" height="62" rx="7" fill="#ffffff" stroke="#374151" stroke-width="1.2"/>
+<text x="630" y="176" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Hands over the data</text>
+<text x="630" y="193" text-anchor="middle" font-size="11" fill="#44403c">reports as CSV · a database</text>
+<text x="630" y="208" text-anchor="middle" font-size="11" fill="#44403c">copy · its support's extract</text>
+<rect id="b17" x="538" y="336" width="184" height="62" rx="7" fill="#ffffff" stroke="#374151" stroke-width="1.2"/>
+<text x="630" y="355" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Gets the data out</text>
+<text x="630" y="372" text-anchor="middle" font-size="11" fill="#44403c">asks for access, then picks</text>
+<text x="630" y="387" text-anchor="middle" font-size="11" fill="#44403c">the way out that works</text>
+<rect id="b18" x="538" y="586" width="184" height="62" rx="7" fill="#ffffff" stroke="#374151" stroke-width="1.2"/>
+<text x="630" y="605" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Grants access</text>
+<text x="630" y="622" text-anchor="middle" font-size="11" fill="#44403c">or asks the DMS's support</text>
+<text x="630" y="637" text-anchor="middle" font-size="11" fill="#44403c">for an extract or SQL views</text>
+<rect id="b19" x="750" y="336" width="184" height="62" rx="7" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="842" y="355" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Runs a load round</text>
+<text x="842" y="372" text-anchor="middle" font-size="11" fill="#44403c">AI tool → prod → validation</text>
+<text x="842" y="387" text-anchor="middle" font-size="11" font-weight="700" font-style="italic" fill="#7e22ce">wipes all but the keep list</text>
+<rect id="b20" x="962" y="336" width="184" height="62" rx="7" fill="#ffffff" stroke="#374151" stroke-width="1.2"/>
+<text x="1054" y="361" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Holds the check-in call</text>
+<text x="1054" y="380" text-anchor="middle" font-size="11" fill="#44403c">then adjusts the scripts</text>
+<rect id="b21" x="962" y="586" width="184" height="62" rx="7" fill="#ffffff" stroke="#374151" stroke-width="1.2"/>
+<text x="1054" y="605" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Answers, asks to keep</text>
+<text x="1054" y="622" text-anchor="middle" font-size="11" fill="#44403c">'keep the customers as</text>
+<text x="1054" y="637" text-anchor="middle" font-size="11" fill="#44403c">they are now'</text>
+<rect id="b22" x="962" y="836" width="184" height="62" rx="7" fill="#ffffff" stroke="#374151" stroke-width="1.2"/>
+<text x="1054" y="855" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Trains on their data</text>
+<text x="1054" y="872" text-anchor="middle" font-size="11" fill="#44403c">and checks it as they go;</text>
+<text x="1054" y="887" text-anchor="middle" font-size="11" fill="#44403c">asks, with them, to keep</text>
+<rect id="b23" x="1174" y="157" width="184" height="62" rx="7" fill="#ffffff" stroke="#374151" stroke-width="1.2"/>
+<text x="1266" y="182" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">The final extract</text>
+<text x="1266" y="201" text-anchor="middle" font-size="11" fill="#44403c">the same way, one last time</text>
+<rect id="b24" x="1174" y="336" width="184" height="62" rx="7" fill="#ffffff" stroke="#374151" stroke-width="1.2"/>
+<text x="1266" y="355" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Runs the final round</text>
+<text x="1266" y="372" text-anchor="middle" font-size="11" fill="#44403c">the last Friday before</text>
+<text x="1266" y="387" text-anchor="middle" font-size="11" fill="#44403c">go-live</text>
+<rect id="b25" x="1174" y="586" width="184" height="62" rx="7" fill="#ffffff" stroke="#374151" stroke-width="1.2"/>
+<text x="1266" y="611" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Works on in the old DMS</text>
+<text x="1266" y="630" text-anchor="middle" font-size="11" fill="#44403c">invoices after the cut-off</text>
+<rect id="b26" x="1174" y="836" width="184" height="62" rx="7" fill="#ffffff" stroke="#374151" stroke-width="1.2"/>
+<text x="1266" y="855" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Checks the final data</text>
+<text x="1266" y="872" text-anchor="middle" font-size="11" fill="#44403c">with the tenant, in the</text>
+<text x="1266" y="887" text-anchor="middle" font-size="11" fill="#44403c">new system</text>
+<rect id="b27" x="1386" y="336" width="184" height="62" rx="7" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="1478" y="361" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Closes the data load</text>
+<text x="1478" y="380" text-anchor="middle" font-size="11" font-weight="700" font-style="italic" fill="#7e22ce">no round after go-live</text>
+<rect id="b28" x="1386" y="586" width="184" height="62" rx="7" fill="#ffffff" stroke="#374151" stroke-width="1.2"/>
+<text x="1478" y="605" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Re-enters by hand</text>
+<text x="1478" y="622" text-anchor="middle" font-size="11" fill="#44403c">open sales and work orders,</text>
+<text x="1478" y="637" text-anchor="middle" font-size="11" fill="#44403c">rentals, Friday's invoices</text>
+<path d="M512,367 L535,367" fill="none" stroke="#9ca3af" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-grey)"/>
+<path d="M724,367 L747,367" fill="none" stroke="#9ca3af" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-grey)"/>
+<path d="M936,367 L959,367" fill="none" stroke="#9ca3af" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-grey)"/>
+<path d="M1148,367 L1171,367" fill="none" stroke="#9ca3af" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-grey)"/>
+<path d="M1360,367 L1383,367" fill="none" stroke="#9ca3af" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-grey)"/>
+<path d="M512,617 L535,617" fill="none" stroke="#9ca3af" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-grey)"/>
+<path d="M724,617 L959,617" fill="none" stroke="#9ca3af" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-grey)"/>
+<path d="M1148,617 L1171,617" fill="none" stroke="#9ca3af" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-grey)"/>
+<path d="M1360,617 L1383,617" fill="none" stroke="#9ca3af" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-grey)"/>
+<path d="M1148,867 L1171,867" fill="none" stroke="#9ca3af" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-grey)"/>
+<path d="M338,400 L338,583" fill="none" stroke="#374151" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="346" y="442" text-anchor="start" font-size="11" fill="#1c1e21">what will be loaded, and</text>
+<text x="346" y="457" text-anchor="start" font-size="11" fill="#1c1e21">what they re-enter by hand</text>
+<path d="M550,221 L550,333" fill="none" stroke="#374151" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="558" y="278" text-anchor="start" font-size="11" fill="#1c1e21">the source of every round</text>
+<path d="M550,400 L550,583" fill="none" stroke="#374151" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="558" y="426" text-anchor="start" font-size="11" fill="#1c1e21">asks for access:</text>
+<text x="558" y="441" text-anchor="start" font-size="11" fill="#1c1e21">no source, no load</text>
+<path d="M710,584 L710,401" fill="none" stroke="#374151" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="702" y="532" text-anchor="end" font-size="11" fill="#1c1e21">lets us in, so the</text>
+<text x="702" y="547" text-anchor="end" font-size="11" fill="#1c1e21">data can come out</text>
+<path d="M974,400 L974,583" fill="none" stroke="#374151" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="982" y="426" text-anchor="start" font-size="11" fill="#1c1e21">edge cases: what does</text>
+<text x="982" y="441" text-anchor="start" font-size="11" fill="#1c1e21">this odd data mean?</text>
+<path d="M1134,584 L1134,401" fill="none" stroke="#374151" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1126" y="532" text-anchor="end" font-size="11" fill="#1c1e21">answers, and what to</text>
+<text x="1126" y="547" text-anchor="end" font-size="11" fill="#1c1e21">keep as it is now</text>
+<path d="M974,834 L974,651" fill="none" stroke="#374151" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="982" y="780" text-anchor="start" font-size="11" fill="#1c1e21">trains them on their data,</text>
+<text x="982" y="795" text-anchor="start" font-size="11" fill="#1c1e21">ready to work on day one</text>
+<path d="M1186,221 L1186,333" fill="none" stroke="#374151" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1194" y="270" text-anchor="start" font-size="11" fill="#1c1e21">the last extract:</text>
+<text x="1194" y="285" text-anchor="start" font-size="11" fill="#1c1e21">its moment is the cut-off</text>
+<path d="M1186,400 L1186,583" fill="none" stroke="#374151" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1194" y="442" text-anchor="start" font-size="11" fill="#1c1e21">the cut-off: later entries</text>
+<text x="1194" y="457" text-anchor="start" font-size="11" fill="#1c1e21">are theirs to re-enter</text>
+<path d="M1186,834 L1186,651" fill="none" stroke="#374151" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1194" y="780" text-anchor="start" font-size="11" fill="#1c1e21">a second pair of eyes</text>
+<text x="1194" y="795" text-anchor="start" font-size="11" fill="#1c1e21">on the final data</text>
+<path d="M1398,400 L1398,583" fill="none" stroke="#374151" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1406" y="442" text-anchor="start" font-size="11" fill="#1c1e21">live work is never wiped:</text>
+<text x="1406" y="457" text-anchor="start" font-size="11" fill="#1c1e21">the data is theirs now</text>
+<path d="M1104,334 L1104,308 L842,308 L842,333" fill="none" stroke="#374151" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="973" y="300" text-anchor="middle" font-size="11" fill="#1c1e21">an answer changes the scripts: one more round</text>
+<text x="160" y="1036" text-anchor="middle" font-size="15" font-weight="600" fill="#1c1e21">Views</text>
+<text x="160" y="1054" text-anchor="middle" font-size="11" fill="#6b7280">built from the three records;</text>
+<text x="160" y="1069" text-anchor="middle" font-size="11" fill="#6b7280">nobody edits them directly</text>
+<rect id="b29" x="318" y="1006" width="412" height="86" rx="10" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.4"/>
+<text x="524" y="1028" text-anchor="middle" font-size="14" font-weight="600" fill="#1c1e21">Go-live date</text>
+<text x="524" y="1047" text-anchor="middle" font-size="11" fill="#14532d">agreed in advance: each role's yes, in its own record</text>
+<text x="524" y="1062" text-anchor="middle" font-size="11" fill="#14532d">one doubt, and it is in question: all are told at once,</text>
+<text x="524" y="1077" text-anchor="middle" font-size="11" fill="#14532d">and each confirms the new date before it counts</text>
+<rect id="b30" x="742" y="1006" width="412" height="86" rx="10" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.4"/>
+<text x="948" y="1028" text-anchor="middle" font-size="14" font-weight="600" fill="#1c1e21">Keep list</text>
+<text x="948" y="1047" text-anchor="middle" font-size="11" fill="#14532d">what the tenant and the consultant asked to keep, together</text>
+<text x="948" y="1062" text-anchor="middle" font-size="11" fill="#14532d">copied onto a round when it starts: all that the wipe spares</text>
+<text x="948" y="1077" text-anchor="middle" font-size="11" fill="#14532d">'keep all the customers the way they are now'</text>
+<rect id="b31" x="1166" y="1006" width="412" height="86" rx="10" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.4"/>
+<text x="1372" y="1028" text-anchor="middle" font-size="14" font-weight="600" fill="#1c1e21">Re-entry list</text>
+<text x="1372" y="1047" text-anchor="middle" font-size="11" fill="#14532d">what the tenant recreates by hand on Monday:</text>
+<text x="1372" y="1062" text-anchor="middle" font-size="11" fill="#14532d">open sales orders, open work orders, open rentals,</text>
+<text x="1372" y="1077" text-anchor="middle" font-size="11" fill="#14532d">and whatever went into the old DMS after the cut-off</text>
+<text x="20" y="1128" font-size="14" font-weight="600" fill="#1c1e21">Scenarios: what can happen, and the record that answers it</text>
+<text x="1580" y="1128" text-anchor="end" font-size="12" fill="#6b7280">solid teal: answered by you · dashed amber: still to ask</text>
+<rect id="b32" x="20" y="1144" width="381" height="86" rx="7" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.3"/>
+<circle cx="42" cy="1166" r="10" fill="#0d9488"/>
+<text x="42" y="1170" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">1</text>
+<text x="60" y="1171" font-size="12.5" font-weight="700" fill="#1c1e21">Invoices after the cut-off</text>
+<rect id="b33" x="269" y="1155" width="120" height="20" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="329" y="1169" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1e21">Data instructions</text>
+<text x="36" y="1196" font-size="11.5" fill="#1c1e21">Friday's extract is taken, and the tenant keeps selling.</text>
+<text x="36" y="1214" font-size="11.5" font-weight="600" fill="#0f766e">Recreated by hand on Monday: they join the re-entry list.</text>
+<rect id="b34" x="413" y="1144" width="381" height="86" rx="7" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.3"/>
+<circle cx="435" cy="1166" r="10" fill="#0d9488"/>
+<text x="435" y="1170" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">2</text>
+<text x="453" y="1171" font-size="12.5" font-weight="700" fill="#1c1e21">Training work, then a round</text>
+<rect id="b35" x="662" y="1155" width="120" height="20" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1"/>
+<text x="722" y="1169" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1e21">Data load</text>
+<text x="429" y="1196" font-size="11.5" fill="#1c1e21">30 customers were fixed during training; a round arrives.</text>
+<text x="429" y="1214" font-size="11.5" font-weight="600" fill="#0f766e">Wiped, unless they were on the keep list.</text>
+<rect id="b36" x="806" y="1144" width="381" height="86" rx="7" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.3"/>
+<circle cx="828" cy="1166" r="10" fill="#0d9488"/>
+<text x="828" y="1170" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">3</text>
+<text x="846" y="1171" font-size="12.5" font-weight="700" fill="#1c1e21">An edge case is answered</text>
+<rect id="b37" x="1055" y="1155" width="120" height="20" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="1115" y="1169" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1e21">Data instructions</text>
+<text x="822" y="1196" font-size="11.5" fill="#1c1e21">'No phone number means a walk-in customer.'</text>
+<text x="822" y="1214" font-size="11.5" font-weight="600" fill="#0f766e">Scripts adjusted, data reloaded: one more round.</text>
+<rect id="b38" x="1199" y="1144" width="381" height="86" rx="7" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.3"/>
+<circle cx="1221" cy="1166" r="10" fill="#0d9488"/>
+<text x="1221" y="1170" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">4</text>
+<text x="1239" y="1171" font-size="12.5" font-weight="700" fill="#1c1e21">The date is not feasible</text>
+<rect id="b39" x="1448" y="1155" width="120" height="20" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="1"/>
+<text x="1508" y="1169" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1e21">Go-live date</text>
+<text x="1215" y="1196" font-size="11.5" fill="#1c1e21">The DMS's support is slow and the extract is late.</text>
+<text x="1215" y="1214" font-size="11.5" font-weight="600" fill="#0f766e">All are told at once; each confirms the new date.</text>
+<rect id="b40" x="20" y="1240" width="381" height="86" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.3" stroke-dasharray="5 3"/>
+<circle cx="42" cy="1262" r="10" fill="#d97706"/>
+<text x="42" y="1266" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">5</text>
+<text x="60" y="1267" font-size="12.5" font-weight="700" fill="#1c1e21">A late edge case</text>
+<rect id="b41" x="269" y="1251" width="120" height="20" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1"/>
+<text x="329" y="1265" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1e21">Data load</text>
+<text x="36" y="1292" font-size="11.5" fill="#1c1e21">A pattern the first extract never had; no time for a call.</text>
+<text x="36" y="1310" font-size="11.5" font-style="italic" fill="#92400e">ask: load with a default, or move the date?</text>
+<rect id="b42" x="413" y="1240" width="381" height="86" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.3" stroke-dasharray="5 3"/>
+<circle cx="435" cy="1262" r="10" fill="#d97706"/>
+<text x="435" y="1266" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">6</text>
+<text x="453" y="1267" font-size="12.5" font-weight="700" fill="#1c1e21">The extract changes shape</text>
+<rect id="b43" x="662" y="1251" width="120" height="20" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1"/>
+<text x="722" y="1265" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1e21">Data load</text>
+<text x="429" y="1292" font-size="11.5" fill="#1c1e21">First a database copy; the last time, CSV reports.</text>
+<text x="429" y="1310" font-size="11.5" font-style="italic" fill="#92400e">ask: do the scripts from round 1 still fit?</text>
+<rect id="b44" x="806" y="1240" width="381" height="86" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.3" stroke-dasharray="5 3"/>
+<circle cx="828" cy="1262" r="10" fill="#d97706"/>
+<text x="828" y="1266" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">7</text>
+<text x="846" y="1267" font-size="12.5" font-weight="700" fill="#1c1e21">Keep, or fix?</text>
+<rect id="b45" x="1055" y="1251" width="120" height="20" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="1"/>
+<text x="1115" y="1265" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1e21">Keep list</text>
+<text x="822" y="1292" font-size="11.5" fill="#1c1e21">'Keep the customers'; a new script would also fix them.</text>
+<text x="822" y="1310" font-size="11.5" font-style="italic" fill="#92400e">ask: whose word wins, the keep or the fix?</text>
+<rect id="b46" x="1199" y="1240" width="381" height="86" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.3" stroke-dasharray="5 3"/>
+<circle cx="1221" cy="1262" r="10" fill="#d97706"/>
+<text x="1221" y="1266" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">8</text>
+<text x="1239" y="1267" font-size="12.5" font-weight="700" fill="#1c1e21">A round during a session</text>
+<rect id="b47" x="1448" y="1251" width="120" height="20" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1"/>
+<text x="1508" y="1265" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1e21">Training</text>
+<text x="1215" y="1292" font-size="11.5" fill="#1c1e21">Trainees are entering data when the wipe starts.</text>
+<text x="1215" y="1310" font-size="11.5" font-style="italic" fill="#92400e">ask: who is warned before a round, and how early?</text>
+<rect id="b48" x="20" y="1336" width="381" height="86" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.3" stroke-dasharray="5 3"/>
+<circle cx="42" cy="1358" r="10" fill="#d97706"/>
+<text x="42" y="1362" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">9</text>
+<text x="60" y="1363" font-size="12.5" font-weight="700" fill="#1c1e21">Kept data, new neighbours</text>
+<rect id="b49" x="269" y="1347" width="120" height="20" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1"/>
+<text x="329" y="1361" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1e21">Data load</text>
+<text x="36" y="1388" font-size="11.5" fill="#1c1e21">Customers are kept; their invoices are loaded again.</text>
+<text x="36" y="1406" font-size="11.5" font-style="italic" fill="#92400e">ask: do the invoices still find their customer?</text>
+<rect id="b50" x="413" y="1336" width="381" height="86" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.3" stroke-dasharray="5 3"/>
+<circle cx="435" cy="1358" r="10" fill="#d97706"/>
+<text x="435" y="1362" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">10</text>
+<text x="453" y="1363" font-size="12.5" font-weight="700" fill="#1c1e21">Access to the old DMS ends</text>
+<rect id="b51" x="662" y="1347" width="120" height="20" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1"/>
+<text x="722" y="1361" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1e21">Data load</text>
+<text x="429" y="1388" font-size="11.5" fill="#1c1e21">After go-live a missed table is noticed.</text>
+<text x="429" y="1406" font-size="11.5" font-style="italic" fill="#92400e">ask: is the final extract kept, and for how long?</text>
+<rect id="b52" x="806" y="1336" width="381" height="86" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.3" stroke-dasharray="5 3"/>
+<circle cx="828" cy="1358" r="10" fill="#d97706"/>
+<text x="828" y="1362" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">11</text>
+<text x="846" y="1363" font-size="12.5" font-weight="700" fill="#1c1e21">Two answers to one question</text>
+<rect id="b53" x="1055" y="1347" width="120" height="20" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="1115" y="1361" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1e21">Data instructions</text>
+<text x="822" y="1388" font-size="11.5" fill="#1c1e21">The owner said merge; the office manager says split.</text>
+<text x="822" y="1406" font-size="11.5" font-style="italic" fill="#92400e">ask: who may answer, and does the later one win?</text>
+<rect id="b54" x="1199" y="1336" width="381" height="86" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.3" stroke-dasharray="5 3"/>
+<circle cx="1221" cy="1358" r="10" fill="#d97706"/>
+<text x="1221" y="1362" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">12</text>
+<text x="1239" y="1363" font-size="12.5" font-weight="700" fill="#1c1e21">The scripts pass; a doubt</text>
+<rect id="b55" x="1448" y="1347" width="120" height="20" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1"/>
+<text x="1508" y="1361" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1e21">Training</text>
+<text x="1215" y="1388" font-size="11.5" fill="#1c1e21">Validation is green; in training the prices look wrong.</text>
+<text x="1215" y="1406" font-size="11.5" font-style="italic" fill="#92400e">ask: does that reopen the check-in, and who decides?</text>
+</svg>
