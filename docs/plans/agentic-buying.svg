@@ -1,0 +1,294 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2100 1794" width="2100" height="1794" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13">
+<title>An agent that buys for me — the records, connected through actions</title>
+<desc>Four records side by side, each drawn as its facts in the order they were recorded: a proposal decided by the agent as scout, the watchlist decided by me when I review, the budget decided by the agent as buyer, and the limits decided by me as owner of the money. Seven numbered arrows connect them: each arrow is an action, and the fact at its tail is the reason the role at its head acts. The market, the broker and the calendar are outside. Three views and sixteen scenarios follow.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#374151" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="2100" height="1794" fill="#ffffff"/>
+<text x="1050" y="34" text-anchor="middle" font-size="18" font-weight="600" fill="#1c1e21">An agent that buys for me — the records, connected through actions</text>
+<text x="1050" y="56" text-anchor="middle" font-size="13" fill="#6b7280">four records, each one the facts a single role decides · 7 actions connect them: a fact in one record is why another role acts · the market, the broker and the calendar are outside · three views · 16 scenarios, 6 of them answered</text>
+<text x="1050" y="76" text-anchor="middle" font-size="12" fill="#6b7280">yellow: the roles · pale: their records · white boxes: facts, in order from top to bottom · dark arrows: actions, numbered · green: views · pink: learned from outside · purple: a real rule, one that refuses</text>
+<rect id="b1" x="20" y="718" width="290" height="50" rx="10" fill="#fef08a" stroke="#ca8a04" stroke-width="1.4"/>
+<text x="165" y="739" text-anchor="middle" font-size="15" font-weight="600" fill="#1c1e21">The agent, scouting</text>
+<text x="165" y="756" text-anchor="middle" font-size="11" fill="#44403c">goal: find what I may have missed</text>
+<rect id="b2" x="20" y="780" width="290" height="248" rx="10" fill="#fef9c3" stroke="#a16207" stroke-width="2.2"/>
+<text x="165" y="798" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="1.2" fill="#92400e">ONE PER IDEA</text>
+<text x="165" y="820" text-anchor="middle" font-size="16" font-weight="700" fill="#1c1e21">Proposal</text>
+<text x="165" y="837" text-anchor="middle" font-size="11" font-style="italic" fill="#0f766e">decided by the agent, as scout</text>
+<text x="165" y="854" text-anchor="middle" font-size="11" font-weight="700" font-style="italic" fill="#7e22ce">rule: a proposal spends nothing by itself</text>
+<line x1="165" y1="864" x2="165" y2="1020" stroke="#d6a94a" stroke-width="2"/>
+<rect id="b3" x="610" y="94" width="290" height="50" rx="10" fill="#fef08a" stroke="#ca8a04" stroke-width="1.4"/>
+<text x="755" y="115" text-anchor="middle" font-size="15" font-weight="600" fill="#1c1e21">Me, reviewing</text>
+<text x="755" y="132" text-anchor="middle" font-size="11" fill="#44403c">goal: own good companies, at my price</text>
+<rect id="b4" x="610" y="156" width="290" height="1080" rx="10" fill="#fef9c3" stroke="#a16207" stroke-width="2.2"/>
+<text x="755" y="174" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="1.2" fill="#92400e">ONE, AND IT IS MINE</text>
+<text x="755" y="196" text-anchor="middle" font-size="16" font-weight="700" fill="#1c1e21">Watchlist</text>
+<text x="755" y="213" text-anchor="middle" font-size="11" font-style="italic" fill="#0f766e">decided by me, when I review</text>
+<text x="755" y="230" text-anchor="middle" font-size="11" fill="#44403c">what is worth owning, and at what price</text>
+<line x1="755" y1="240" x2="755" y2="1228" stroke="#d6a94a" stroke-width="2"/>
+<rect id="b5" x="1200" y="94" width="290" height="50" rx="10" fill="#fef08a" stroke="#ca8a04" stroke-width="1.4"/>
+<text x="1345" y="115" text-anchor="middle" font-size="15" font-weight="600" fill="#1c1e21">The agent, buying</text>
+<text x="1345" y="132" text-anchor="middle" font-size="11" fill="#44403c">goal: buy what I pre-approved, while I am away</text>
+<rect id="b6" x="1200" y="156" width="290" height="1080" rx="10" fill="#fef9c3" stroke="#a16207" stroke-width="2.2"/>
+<text x="1345" y="174" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="1.2" fill="#92400e">ONE PER MONTH</text>
+<text x="1345" y="196" text-anchor="middle" font-size="16" font-weight="700" fill="#1c1e21">Budget</text>
+<text x="1345" y="213" text-anchor="middle" font-size="11" font-style="italic" fill="#0f766e">decided by the agent, as buyer</text>
+<text x="1345" y="230" text-anchor="middle" font-size="11" font-weight="700" font-style="italic" fill="#7e22ce">rule: it only buys; every sale is mine</text>
+<line x1="1345" y1="240" x2="1345" y2="1228" stroke="#d6a94a" stroke-width="2"/>
+<rect id="b7" x="1790" y="94" width="290" height="50" rx="10" fill="#fef08a" stroke="#ca8a04" stroke-width="1.4"/>
+<text x="1935" y="115" text-anchor="middle" font-size="15" font-weight="600" fill="#1c1e21">Me, owning the money</text>
+<text x="1935" y="132" text-anchor="middle" font-size="11" fill="#44403c">goal: never more at stake than I decided</text>
+<rect id="b8" x="1790" y="156" width="290" height="196" rx="10" fill="#fef9c3" stroke="#a16207" stroke-width="2.2"/>
+<text x="1935" y="174" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="1.2" fill="#92400e">ONE, AND IT IS MINE</text>
+<text x="1935" y="196" text-anchor="middle" font-size="16" font-weight="700" fill="#1c1e21">Limits</text>
+<text x="1935" y="213" text-anchor="middle" font-size="11" font-style="italic" fill="#0f766e">decided by me, as owner of the money</text>
+<text x="1935" y="230" text-anchor="middle" font-size="11" fill="#44403c">how much may be spent, how big a position</text>
+<line x1="1935" y1="240" x2="1935" y2="344" stroke="#d6a94a" stroke-width="2"/>
+<rect id="b9" x="1806" y="248" width="258" height="38" rx="7" fill="#ffffff" stroke="#374151" stroke-width="1.2"/>
+<text x="1935" y="264" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Monthly budget set</text>
+<text x="1935" y="279" text-anchor="middle" font-size="11" fill="#44403c">$1,000 a month: my buys and the agent's</text>
+<rect id="b10" x="1806" y="300" width="258" height="38" rx="7" fill="#ffffff" stroke="#374151" stroke-width="1.2"/>
+<text x="1935" y="316" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Cap set</text>
+<text x="1935" y="331" text-anchor="middle" font-size="11" fill="#44403c">no position above 15% of the portfolio</text>
+<rect id="b11" x="1216" y="352" width="258" height="38" rx="7" fill="#ffffff" stroke="#374151" stroke-width="1.2"/>
+<text x="1345" y="368" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Month started</text>
+<text x="1345" y="383" text-anchor="middle" font-size="11" fill="#44403c">December: $1,000 to spend, cap 15%</text>
+<rect id="b12" x="626" y="404" width="258" height="38" rx="7" fill="#ffffff" stroke="#374151" stroke-width="1.2"/>
+<text x="755" y="420" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Company reviewed: buy</text>
+<text x="755" y="435" text-anchor="middle" font-size="11" fill="#44403c">NVDA: the moat holds</text>
+<rect id="b13" x="626" y="456" width="258" height="38" rx="7" fill="#ffffff" stroke="#374151" stroke-width="1.2"/>
+<text x="755" y="472" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Trigger set</text>
+<text x="755" y="487" text-anchor="middle" font-size="11" fill="#44403c">NVDA: buy under $120</text>
+<rect id="b14" x="1216" y="508" width="258" height="38" rx="7" fill="#fdf2f8" stroke="#db2777" stroke-width="1.4"/>
+<text x="1345" y="524" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Trigger hit</text>
+<text x="1345" y="539" text-anchor="middle" font-size="11" fill="#9d174d">NVDA at $119.50, as the market says</text>
+<rect id="b15" x="1216" y="560" width="258" height="38" rx="7" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="1345" y="576" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Order sent</text>
+<text x="1345" y="591" text-anchor="middle" font-size="11" font-weight="700" font-style="italic" fill="#7e22ce">rule: trigger, budget, cap: all three</text>
+<rect id="b16" x="1216" y="612" width="258" height="38" rx="7" fill="#fdf2f8" stroke="#db2777" stroke-width="1.4"/>
+<text x="1345" y="628" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Order filled</text>
+<text x="1345" y="643" text-anchor="middle" font-size="11" fill="#9d174d">8 shares at $119.40, says the broker</text>
+<rect id="b17" x="626" y="664" width="258" height="38" rx="7" fill="#ffffff" stroke="#374151" stroke-width="1.2"/>
+<text x="755" y="680" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Agent's buy noted</text>
+<text x="755" y="695" text-anchor="middle" font-size="11" fill="#44403c">my record now says 8 more NVDA</text>
+<rect id="b18" x="626" y="716" width="258" height="38" rx="7" fill="#ffffff" stroke="#374151" stroke-width="1.2"/>
+<text x="755" y="732" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Bought, by me</text>
+<text x="755" y="747" text-anchor="middle" font-size="11" fill="#44403c">10 NVDA on the 5th: my own order</text>
+<rect id="b19" x="1216" y="768" width="258" height="38" rx="7" fill="#ffffff" stroke="#374151" stroke-width="1.2"/>
+<text x="1345" y="784" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Owner's buy counted</text>
+<text x="1345" y="799" text-anchor="middle" font-size="11" fill="#44403c">it uses the same month's money</text>
+<rect id="b20" x="1216" y="820" width="258" height="38" rx="7" fill="#ffffff" stroke="#374151" stroke-width="1.2"/>
+<text x="1345" y="836" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Trigger passed over</text>
+<text x="1345" y="851" text-anchor="middle" font-size="11" fill="#44403c">no money left this month: nothing sent</text>
+<rect id="b21" x="36" y="872" width="258" height="38" rx="7" fill="#ffffff" stroke="#374151" stroke-width="1.2"/>
+<text x="165" y="888" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Proposal made</text>
+<text x="165" y="903" text-anchor="middle" font-size="11" fill="#44403c">COST: its reason, and the price it saw</text>
+<rect id="b22" x="626" y="924" width="258" height="38" rx="7" fill="#ffffff" stroke="#374151" stroke-width="1.2"/>
+<text x="755" y="940" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Proposal answered</text>
+<text x="755" y="955" text-anchor="middle" font-size="11" fill="#44403c">yes: followed, with a trigger · or no</text>
+<rect id="b23" x="36" y="976" width="258" height="38" rx="7" fill="#ffffff" stroke="#374151" stroke-width="1.2"/>
+<text x="165" y="992" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Proposal closed</text>
+<text x="165" y="1007" text-anchor="middle" font-size="11" fill="#44403c">answered: it is not asked twice</text>
+<rect id="b24" x="626" y="1028" width="258" height="38" rx="7" fill="#ffffff" stroke="#374151" stroke-width="1.2"/>
+<text x="755" y="1044" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Trigger withdrawn</text>
+<text x="755" y="1059" text-anchor="middle" font-size="11" fill="#44403c">I changed my mind: it takes me months</text>
+<rect id="b25" x="1216" y="1080" width="258" height="38" rx="7" fill="#ffffff" stroke="#374151" stroke-width="1.2"/>
+<text x="1345" y="1096" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Watching stopped</text>
+<text x="1345" y="1111" text-anchor="middle" font-size="11" fill="#44403c">without a trigger there is no order</text>
+<rect id="b26" x="626" y="1132" width="258" height="38" rx="7" fill="#ffffff" stroke="#374151" stroke-width="1.2"/>
+<text x="755" y="1148" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Sold, by me</text>
+<text x="755" y="1163" text-anchor="middle" font-size="11" fill="#44403c">every sale is mine</text>
+<rect id="b27" x="1216" y="1184" width="258" height="38" rx="7" fill="#fdf2f8" stroke="#db2777" stroke-width="1.4"/>
+<text x="1345" y="1200" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1e21">Month ended</text>
+<text x="1345" y="1215" text-anchor="middle" font-size="11" fill="#9d174d">says the calendar: a new Budget starts</text>
+<rect id="b28" x="1216" y="668" width="258" height="74" rx="7" fill="#ffffff" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="5 3"/>
+<text x="1345" y="690" text-anchor="middle" font-size="11.5" font-weight="600" fill="#374151">the three rows above repeat:</text>
+<text x="1345" y="708" text-anchor="middle" font-size="11" font-style="italic" fill="#44403c">once for every trigger that hits,</text>
+<text x="1345" y="723" text-anchor="middle" font-size="11" font-style="italic" fill="#44403c">while the month still has money</text>
+<path d="M1806,329 L1774,329 L1774,365 L1477,365" fill="none" stroke="#374151" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1630" y="346" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c1e21">1 · agent: opens the month</text>
+<text x="1630" y="359" text-anchor="middle" font-size="11" fill="#44403c">it copies the limits as they stand that day</text>
+<path d="M884,485 L916,485 L916,521 L1213,521" fill="none" stroke="#374151" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1060" y="502" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c1e21">2 · agent: watches the price for me</text>
+<text x="1060" y="515" text-anchor="middle" font-size="11" fill="#44403c">a trigger is my yes, given in advance</text>
+<path d="M1216,641 L1184,641 L1184,677 L887,677" fill="none" stroke="#374151" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1040" y="658" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c1e21">3 · system: notes it on my watchlist</text>
+<text x="1040" y="671" text-anchor="middle" font-size="11" fill="#44403c">my next review starts from what I own</text>
+<path d="M884,745 L916,745 L916,781 L1213,781" fill="none" stroke="#374151" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1060" y="762" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c1e21">4 · agent: counts it against the month</text>
+<text x="1060" y="775" text-anchor="middle" font-size="11" fill="#44403c">one budget, for my buys and its own</text>
+<path d="M294,901 L326,901 L326,937 L623,937" fill="none" stroke="#374151" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="470" y="918" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c1e21">5 · me: answers the proposal</text>
+<text x="470" y="931" text-anchor="middle" font-size="11" fill="#44403c">a yes is a trigger: one way to the money</text>
+<path d="M626,953 L594,953 L594,989 L297,989" fill="none" stroke="#374151" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="450" y="970" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c1e21">6 · agent: closes the proposal</text>
+<text x="450" y="983" text-anchor="middle" font-size="11" fill="#44403c">my answer ends it</text>
+<path d="M884,1057 L916,1057 L916,1093 L1213,1093" fill="none" stroke="#374151" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1060" y="1074" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c1e21">7 · agent: stops watching it</text>
+<text x="1060" y="1087" text-anchor="middle" font-size="11" fill="#44403c">my yes is taken back</text>
+<rect id="b29" x="20" y="94" width="290" height="90" rx="10" fill="#fbcfe8" stroke="#db2777" stroke-width="1.4"/>
+<text x="165" y="115" text-anchor="middle" font-size="14" font-weight="600" fill="#1c1e21">Outside: market, broker, calendar</text>
+<text x="165" y="134" text-anchor="middle" font-size="11" fill="#44403c">we own none of them: prices, fills, dates</text>
+<text x="165" y="149" text-anchor="middle" font-size="11" fill="#44403c">what they say is noted on a pink fact</text>
+<text x="165" y="164" text-anchor="middle" font-size="11" fill="#44403c">a simulated broker first; real money later</text>
+<rect id="b30" x="20" y="200" width="290" height="106" rx="10" fill="#f9fafb" stroke="#d1d5db"/>
+<text x="165" y="221" text-anchor="middle" font-size="14" font-weight="600" fill="#1c1e21">How to read it</text>
+<text x="165" y="240" text-anchor="middle" font-size="11" fill="#44403c">a box is a fact, in the order it was recorded</text>
+<text x="165" y="255" text-anchor="middle" font-size="11" fill="#44403c">an arrow is an action: the fact at its tail</text>
+<text x="165" y="270" text-anchor="middle" font-size="11" fill="#44403c">is why the role at its head acts</text>
+<text x="165" y="285" text-anchor="middle" font-size="11" fill="#44403c">no arrow in: the role's own step</text>
+<text x="165" y="300" text-anchor="middle" font-size="11" fill="#44403c">a short card: a record with a short life</text>
+<rect id="b31" x="1790" y="372" width="290" height="92" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.3" stroke-dasharray="5 3"/>
+<text x="1935" y="393" text-anchor="middle" font-size="13" font-weight="600" fill="#92400e">To ask: is Limits a record at all?</text>
+<text x="1935" y="412" text-anchor="middle" font-size="11" fill="#44403c">It refuses nothing: it is my two settings.</text>
+<text x="1935" y="427" text-anchor="middle" font-size="11" fill="#44403c">An aggregate stands for a rule it protects,</text>
+<text x="1935" y="442" text-anchor="middle" font-size="11" fill="#44403c">and the Budget copies these at month start.</text>
+<text x="165" y="1286" text-anchor="middle" font-size="15" font-weight="600" fill="#1c1e21">Views</text>
+<text x="165" y="1304" text-anchor="middle" font-size="11" fill="#6b7280">built from the four records;</text>
+<text x="165" y="1319" text-anchor="middle" font-size="11" fill="#6b7280">nobody edits them directly</text>
+<rect id="b32" x="330" y="1256" width="575" height="86" rx="10" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.4"/>
+<text x="617.5" y="1278" text-anchor="middle" font-size="14" font-weight="600" fill="#1c1e21">The month's money</text>
+<text x="617.5" y="1297" text-anchor="middle" font-size="11" fill="#14532d">the month's budget, less my own buys and the agent's orders</text>
+<text x="617.5" y="1312" text-anchor="middle" font-size="11" fill="#14532d">an order that ends the day unfilled gives its money back</text>
+<text x="617.5" y="1327" text-anchor="middle" font-size="11" fill="#14532d">the agent may spend only what this shows</text>
+<rect id="b33" x="917" y="1256" width="575" height="86" rx="10" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.4"/>
+<text x="1204.5" y="1278" text-anchor="middle" font-size="14" font-weight="600" fill="#1c1e21">Room under the cap</text>
+<text x="1204.5" y="1297" text-anchor="middle" font-size="11" fill="#14532d">15% of the portfolio, less what I already hold of the company</text>
+<text x="1204.5" y="1312" text-anchor="middle" font-size="11" fill="#14532d">worked out from the broker's holdings and the market's price</text>
+<text x="1204.5" y="1327" text-anchor="middle" font-size="11" fill="#14532d">at the moment of the order, and copied onto it</text>
+<rect id="b34" x="1504" y="1256" width="575" height="86" rx="10" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.4"/>
+<text x="1791.5" y="1278" text-anchor="middle" font-size="14" font-weight="600" fill="#1c1e21">What the agent did</text>
+<text x="1791.5" y="1297" text-anchor="middle" font-size="11" fill="#14532d">orders sent and filled, triggers passed over and why,</text>
+<text x="1791.5" y="1312" text-anchor="middle" font-size="11" fill="#14532d">and the proposals still waiting for my answer</text>
+<text x="1791.5" y="1327" text-anchor="middle" font-size="11" fill="#14532d">what I read before my next review</text>
+<text x="20" y="1378" font-size="14" font-weight="600" fill="#1c1e21">Scenarios: what can happen, where it hits, and the record that answers it</text>
+<text x="2080" y="1378" text-anchor="end" font-size="12" fill="#6b7280">solid teal: answered by me · dashed amber: still to decide</text>
+<rect id="b35" x="20" y="1394" width="506" height="86" rx="7" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.3"/>
+<circle cx="42" cy="1416" r="10" fill="#0d9488"/>
+<text x="42" y="1420" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">1</text>
+<text x="60" y="1421" font-size="12.5" font-weight="700" fill="#1c1e21">Bad news, and the trigger hits</text>
+<rect id="b36" x="338" y="1405" width="176" height="20" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1"/>
+<text x="426" y="1419" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1e21">at action 2 · Budget</text>
+<text x="36" y="1446" font-size="11.5" fill="#1c1e21">A lawsuit drops NVDA to $119.50 on a Tuesday.</text>
+<text x="36" y="1464" font-size="11.5" font-weight="600" fill="#0f766e">It buys anyway. News reaches it only when I change the watchlist.</text>
+<rect id="b37" x="538" y="1394" width="506" height="86" rx="7" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.3"/>
+<circle cx="560" cy="1416" r="10" fill="#0d9488"/>
+<text x="560" y="1420" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">2</text>
+<text x="578" y="1421" font-size="12.5" font-weight="700" fill="#1c1e21">The price stays under the trigger</text>
+<rect id="b38" x="856" y="1405" width="176" height="20" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1"/>
+<text x="944" y="1419" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1e21">at Order sent · Budget</text>
+<text x="554" y="1446" font-size="11.5" fill="#1c1e21">NVDA sits below $120 all week.</text>
+<text x="554" y="1464" font-size="11.5" font-weight="600" fill="#0f766e">The month's whole budget goes at the first hit; none is left for Tuesday.</text>
+<rect id="b39" x="1056" y="1394" width="506" height="86" rx="7" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.3"/>
+<circle cx="1078" cy="1416" r="10" fill="#0d9488"/>
+<text x="1078" y="1420" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">3</text>
+<text x="1096" y="1421" font-size="12.5" font-weight="700" fill="#1c1e21">Two triggers, one budget</text>
+<rect id="b40" x="1374" y="1405" width="176" height="20" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1"/>
+<text x="1462" y="1419" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1e21">at Order sent · Budget</text>
+<text x="1072" y="1446" font-size="11.5" fill="#1c1e21">Two hit in the same minute, and the money covers one.</text>
+<text x="1072" y="1464" font-size="11.5" font-weight="600" fill="#0f766e">The one furthest below its trigger gets it; the other is passed over.</text>
+<rect id="b41" x="1574" y="1394" width="506" height="86" rx="7" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.3"/>
+<circle cx="1596" cy="1416" r="10" fill="#0d9488"/>
+<text x="1596" y="1420" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">4</text>
+<text x="1614" y="1421" font-size="12.5" font-weight="700" fill="#1c1e21">I buy on my own</text>
+<rect id="b42" x="1892" y="1405" width="176" height="20" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1"/>
+<text x="1980" y="1419" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1e21">at action 4 · Budget</text>
+<text x="1590" y="1446" font-size="11.5" fill="#1c1e21">I buy 10 NVDA myself on the 5th.</text>
+<text x="1590" y="1464" font-size="11.5" font-weight="600" fill="#0f766e">It counts against the same month's budget.</text>
+<rect id="b43" x="20" y="1490" width="506" height="86" rx="7" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.3"/>
+<circle cx="42" cy="1512" r="10" fill="#0d9488"/>
+<text x="42" y="1516" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">5</text>
+<text x="60" y="1517" font-size="12.5" font-weight="700" fill="#1c1e21">The order does not fill</text>
+<rect id="b44" x="338" y="1501" width="176" height="20" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1"/>
+<text x="426" y="1515" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1e21">at Order sent · Budget</text>
+<text x="36" y="1542" font-size="11.5" fill="#1c1e21">The bid is $119.50, and the price jumps back before the close.</text>
+<text x="36" y="1560" font-size="11.5" font-weight="600" fill="#0f766e">The money is free again tomorrow.</text>
+<rect id="b45" x="538" y="1490" width="506" height="86" rx="7" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.3"/>
+<circle cx="560" cy="1512" r="10" fill="#0d9488"/>
+<text x="560" y="1516" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">6</text>
+<text x="578" y="1517" font-size="12.5" font-weight="700" fill="#1c1e21">A 20% drop in a day</text>
+<rect id="b46" x="856" y="1501" width="176" height="20" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1"/>
+<text x="944" y="1515" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1e21">a rule · Budget</text>
+<text x="554" y="1542" font-size="11.5" fill="#1c1e21">A company the agent bought falls hard.</text>
+<text x="554" y="1560" font-size="11.5" font-weight="600" fill="#0f766e">It never sells. Every sale is mine.</text>
+<rect id="b47" x="1056" y="1490" width="506" height="86" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.3" stroke-dasharray="5 3"/>
+<circle cx="1078" cy="1512" r="10" fill="#d97706"/>
+<text x="1078" y="1516" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">7</text>
+<text x="1096" y="1517" font-size="12.5" font-weight="700" fill="#1c1e21">5%, or the room up to 15%?</text>
+<rect id="b48" x="1374" y="1501" width="176" height="20" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1"/>
+<text x="1462" y="1515" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1e21">at action 1 · Limits</text>
+<text x="1072" y="1542" font-size="11.5" fill="#1c1e21">NVDA is 5% of the portfolio, the cap is 15%, and I said 'an additional 5% or less'.</text>
+<text x="1072" y="1560" font-size="11.5" font-style="italic" fill="#92400e">decide: is 5% a third limit on one buy, or the room left under the cap?</text>
+<rect id="b49" x="1574" y="1490" width="506" height="86" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.3" stroke-dasharray="5 3"/>
+<circle cx="1596" cy="1512" r="10" fill="#d97706"/>
+<text x="1596" y="1516" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">8</text>
+<text x="1614" y="1517" font-size="12.5" font-weight="700" fill="#1c1e21">The order would pass the cap</text>
+<rect id="b50" x="1892" y="1501" width="176" height="20" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1"/>
+<text x="1980" y="1515" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1e21">at Order sent · Budget</text>
+<text x="1590" y="1542" font-size="11.5" fill="#1c1e21">$1,000 more would take a position to 16%.</text>
+<text x="1590" y="1560" font-size="11.5" font-style="italic" fill="#92400e">decide: buy less, up to the cap, or buy nothing?</text>
+<rect id="b51" x="20" y="1586" width="506" height="86" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.3" stroke-dasharray="5 3"/>
+<circle cx="42" cy="1608" r="10" fill="#d97706"/>
+<text x="42" y="1612" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">9</text>
+<text x="60" y="1613" font-size="12.5" font-weight="700" fill="#1c1e21">A wrong price</text>
+<rect id="b52" x="338" y="1597" width="176" height="20" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1"/>
+<text x="426" y="1611" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1e21">at action 2 · Budget</text>
+<text x="36" y="1638" font-size="11.5" fill="#1c1e21">The market shows $1 for a second, and every trigger hits.</text>
+<text x="36" y="1656" font-size="11.5" font-style="italic" fill="#92400e">decide: limit orders only? A pause, or is one month's budget brake enough?</text>
+<rect id="b53" x="538" y="1586" width="506" height="86" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.3" stroke-dasharray="5 3"/>
+<circle cx="560" cy="1608" r="10" fill="#d97706"/>
+<text x="560" y="1612" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">10</text>
+<text x="578" y="1613" font-size="12.5" font-weight="700" fill="#1c1e21">A trigger withdrawn mid-order</text>
+<rect id="b54" x="856" y="1597" width="176" height="20" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1"/>
+<text x="944" y="1611" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1e21">at action 7 · Budget</text>
+<text x="554" y="1638" font-size="11.5" fill="#1c1e21">I withdraw a trigger while its order is at the broker.</text>
+<text x="554" y="1656" font-size="11.5" font-style="italic" fill="#92400e">decide: is that order cancelled, or left to fill?</text>
+<rect id="b55" x="1056" y="1586" width="506" height="86" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.3" stroke-dasharray="5 3"/>
+<circle cx="1078" cy="1608" r="10" fill="#d97706"/>
+<text x="1078" y="1612" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">11</text>
+<text x="1096" y="1613" font-size="12.5" font-weight="700" fill="#1c1e21">The month turns</text>
+<rect id="b56" x="1374" y="1597" width="176" height="20" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1"/>
+<text x="1462" y="1611" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1e21">at Month ended · Budget</text>
+<text x="1072" y="1638" font-size="11.5" fill="#1c1e21">An order sent on the 31st fills on the 1st, and $300 was never spent.</text>
+<text x="1072" y="1656" font-size="11.5" font-style="italic" fill="#92400e">decide: which month pays, and is unspent money carried over?</text>
+<rect id="b57" x="1574" y="1586" width="506" height="86" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.3" stroke-dasharray="5 3"/>
+<circle cx="1596" cy="1608" r="10" fill="#d97706"/>
+<text x="1596" y="1612" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">12</text>
+<text x="1614" y="1613" font-size="12.5" font-weight="700" fill="#1c1e21">A proposal goes unanswered</text>
+<rect id="b58" x="1892" y="1597" width="176" height="20" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="1"/>
+<text x="1980" y="1611" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1e21">at action 6 · Proposal</text>
+<text x="1590" y="1638" font-size="11.5" fill="#1c1e21">Three days pass, and the price has moved 8%.</text>
+<text x="1590" y="1656" font-size="11.5" font-style="italic" fill="#92400e">decide: does it expire, with the price it was made at?</text>
+<rect id="b59" x="20" y="1682" width="506" height="86" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.3" stroke-dasharray="5 3"/>
+<circle cx="42" cy="1704" r="10" fill="#d97706"/>
+<text x="42" y="1708" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">13</text>
+<text x="60" y="1709" font-size="12.5" font-weight="700" fill="#1c1e21">I change a limit mid-month</text>
+<rect id="b60" x="338" y="1693" width="176" height="20" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1"/>
+<text x="426" y="1707" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1e21">at action 1 · Limits</text>
+<text x="36" y="1734" font-size="11.5" fill="#1c1e21">On the 12th I lower the budget from $1,000 to $500; $700 is already spent.</text>
+<text x="36" y="1752" font-size="11.5" font-style="italic" fill="#92400e">decide: does the change count now, or from next month?</text>
+<rect id="b61" x="538" y="1682" width="506" height="86" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.3" stroke-dasharray="5 3"/>
+<circle cx="560" cy="1704" r="10" fill="#d97706"/>
+<text x="560" y="1708" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">14</text>
+<text x="578" y="1709" font-size="12.5" font-weight="700" fill="#1c1e21">The order fills in part</text>
+<rect id="b62" x="856" y="1693" width="176" height="20" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1"/>
+<text x="944" y="1707" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1e21">at Order sent · Budget</text>
+<text x="554" y="1734" font-size="11.5" fill="#1c1e21">$400 of the $1,000 fills before the close.</text>
+<text x="554" y="1752" font-size="11.5" font-style="italic" fill="#92400e">decide: is the rest free tomorrow, and may the same trigger buy again?</text>
+<rect id="b63" x="1056" y="1682" width="506" height="86" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.3" stroke-dasharray="5 3"/>
+<circle cx="1078" cy="1704" r="10" fill="#d97706"/>
+<text x="1078" y="1708" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">15</text>
+<text x="1096" y="1709" font-size="12.5" font-weight="700" fill="#1c1e21">The agent runs twice</text>
+<rect id="b64" x="1374" y="1693" width="176" height="20" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1"/>
+<text x="1462" y="1707" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1e21">at Order sent · Budget</text>
+<text x="1072" y="1734" font-size="11.5" fill="#1c1e21">It is started twice by mistake, and both runs see the same trigger.</text>
+<text x="1072" y="1752" font-size="11.5" font-style="italic" fill="#92400e">to design: the second run must find the money already taken.</text>
+<rect id="b65" x="1574" y="1682" width="506" height="86" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.3" stroke-dasharray="5 3"/>
+<circle cx="1596" cy="1704" r="10" fill="#d97706"/>
+<text x="1596" y="1708" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">16</text>
+<text x="1614" y="1709" font-size="12.5" font-weight="700" fill="#1c1e21">A position passes 15% on its own</text>
+<rect id="b66" x="1892" y="1693" width="176" height="20" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1"/>
+<text x="1980" y="1707" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1e21">a rule · Budget</text>
+<text x="1590" y="1734" font-size="11.5" fill="#1c1e21">NVDA doubles and is now 22% of the portfolio.</text>
+<text x="1590" y="1752" font-size="11.5" font-style="italic" fill="#92400e">decide: the cap only stops new buys, and nothing is sold. Agreed?</text>
+</svg>
